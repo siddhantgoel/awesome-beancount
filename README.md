@@ -259,6 +259,7 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
     - [Plain text accounting with Beancount](https://www.jorgee.net/blog/2017-06-16/)
     - [Using LLMs to turn scripts into applications](https://djharper.dev/post/2025/08/19/using-llms-to-turn-scripts-into-applications/)
     - [One Number I Trust: Plain-Text Accounting for a Multi-Currency Household](https://lalitm.com/post/one-number-i-trust/)
+    - [Price Your Desired Salary Like an Investor](https://firenomics.com/income/how-to-answer-desired-salary/) - Firenomics prices a target salary with investor math (40% savings-rate framing and the opportunity cost of staying put).
     - [Building Useful Agents Over Email](https://haulos.com/blog/building-agents-over-email/#accountant) - Pyry Haulos uses Claude Code to turn emailed receipts and bank statements into Beancount pull requests.
 - French
     - [Beancount ou la comptabilité pour les hackers](https://cyril.deguet.com/fr/2015/09/03/beancount-comptabilite-pour-hackers/)
