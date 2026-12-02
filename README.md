@@ -227,6 +227,7 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 - [Beancount Bot](https://github.com/StdioA/beancount-bot) - Telegram / Mattermost bot to generate new transactions with few words
 - [Beancount Categorizer](https://github.com/bratekarate/beancount-categorizer) - Automatically categorize your transactions using simple regex-based rules
 - [ofxtools](https://github.com/csingley/ofxtools) - Python library for working with Open Financial Exchange (OFX) data
+- [qbo-ofx-validator](https://github.com/hanzili/qbo-ofx-validator) - Offline, zero-dependency CLI to validate QuickBooks (`.qbo` / OFX) and Xero bank statement CSV files locally before ledger import (MIT)
 - [double-entry-generator](https://github.com/deb-sig/double-entry-generator) - Rule-based double-entry bookkeeping importer (from Alipay/WeChat/Huobi to Beancount).
 - [beancount-parser](https://github.com/LaunchPlatform/beancount-parser) - Standalone Lark based Beancount syntax parser (not relying on Beancount library)
 - [beancount-black](https://github.com/LaunchPlatform/beancount-black) - Opinionated code formatter, just like Python's black code formatter but for Beancount
