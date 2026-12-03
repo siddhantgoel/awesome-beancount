@@ -11,7 +11,7 @@ system — ideal for plain text accounting users and Python software developers.
 
 - [Plain Text Accounting](https://plaintextaccounting.org)
 - [Accounting for the simple minds with plain text accounting](https://dustri.org/b/accounting-for-the-simple-minds-with-plain-text-accounting.html)
-- [Command line accounting: From mint.com to Ledger](https://muehe.org/posts/command-line-accounting/)
+- [Command line accounting: From mint.com to Ledger](https://muehe.org/posts/2016-11-19-command-line-accounting/)
 
 ## Official Resources
 
@@ -20,7 +20,7 @@ system — ideal for plain text accounting users and Python software developers.
 - Documentation
     - [Google Docs](https://docs.google.com/document/d/1RaondTJCS_IUPBHFNdT8oqFKJjVJDsfsn6JEjBG04eA/edit)
     - [GitHub Pages](https://beancount.github.io/docs/) ([generated](https://github.com/beancount/docs) from Google Docs)
-- [External Contributions to Beancount](https://beancount.github.io/docs/external_contributions.html)
+- [External Contributions to Beancount](https://beancount.github.io/docs/external_contributions/)
 
 ## Alternative Implementations
 
@@ -156,7 +156,6 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 
 ## Editor Support
 
-- [Atom](https://atom.io/packages/beancount)
 - [Beancount Language Server](https://github.com/polarmutex/beancount-language-server)
 - [Emacs](https://github.com/beancount/beancount-mode)
 - [Sublime Text](https://github.com/norseghost/sublime-beancount)
@@ -164,7 +163,6 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 - [VSCode](https://marketplace.visualstudio.com/items?itemName=Lencerf.beancount)
 - [Vim](https://github.com/nathangrigg/vim-beancount)
 - [Zed](https://github.com/zed-extensions/beancount)
-- [ctags](https://github.com/aldur/dotfiles/blob/master/various/ctags/beancount.ctags)
 
 ## Plugins
 
@@ -232,9 +230,9 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 - [beancount-black](https://github.com/LaunchPlatform/beancount-black) - Opinionated code formatter, just like Python's black code formatter but for Beancount
 - [beanhub-web-react](https://github.com/LaunchPlatform/beanhub-web-react) - React components for beancount entry input forms and [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms)
 - [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms) - Data types and processors of custom beancount forms for inputting repeating similar entries easily
-- [beanhub-cli](https://github.com/LaunchPlatform/beancount-cli) - Beancount command line tools with features like formatter, [beanhub-import](https://github.com/LaunchPlatform/beancount-import) and a [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms) web app
-- [beanhub-extract](https://github.com/LaunchPlatform/beancount-extract) - Simple Python library for extracting all kinds of bank export CSV files into standardized transaction data objects
-- [beanhub-import](https://github.com/LaunchPlatform/beancount-import) - Declarative idempotent rule-based beancount transaction import engine in Python consumes data extracted by [beanhub-extract](https://github.com/LaunchPlatform/beanhub-extract)
+- [beanhub-cli](https://github.com/LaunchPlatform/beanhub-cli) - Beancount command line tools with features like formatter, [beanhub-import](https://github.com/LaunchPlatform/beanhub-import) and a [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms) web app
+- [beanhub-extract](https://github.com/LaunchPlatform/beanhub-extract) - Simple Python library for extracting all kinds of bank export CSV files into standardized transaction data objects
+- [beanhub-import](https://github.com/LaunchPlatform/beanhub-import) - Declarative idempotent rule-based beancount transaction import engine in Python consumes data extracted by [beanhub-extract](https://github.com/LaunchPlatform/beanhub-extract)
 - [beanahead](https://github.com/maread99/beanahead) - Administer future transactions for a beancount ledger
 - [beanquery-mcp](https://github.com/vanto/beanquery-mcp) - MCP (Model Context Protocol) server for Beancount Ledger files
 - [Slashbooks](https://github.com/giltotherescue/slashbooks) - Local-first bookkeeping agent that can export Beancount for inspection in PTA tools
@@ -256,12 +254,11 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
     - [Managing Personal Finances using Python](https://sgoel.dev/posts/managing-personal-finances-using-python/)
     - [Moving on to Beancount](https://bloerg.net/posts/moving-on-to-beancount/)
     - [No-Bullshit Beancount Introduction](https://web.archive.org/web/20221119110728/https://blog.leononame.dev/2019/08/beancount/)
-    - [Plain text accounting with Beancount](https://www.jorgee.net/blog/2017-06-16/)
     - [Using LLMs to turn scripts into applications](https://djharper.dev/post/2025/08/19/using-llms-to-turn-scripts-into-applications/)
     - [One Number I Trust: Plain-Text Accounting for a Multi-Currency Household](https://lalitm.com/post/one-number-i-trust/)
     - [Building Useful Agents Over Email](https://haulos.com/blog/building-agents-over-email/#accountant) - Pyry Haulos uses Claude Code to turn emailed receipts and bank statements into Beancount pull requests.
 - French
-    - [Beancount ou la comptabilité pour les hackers](https://cyril.deguet.com/fr/2015/09/03/beancount-comptabilite-pour-hackers/)
+    - [Beancount ou la comptabilité pour les hackers](https://cyril.deguet.com/blog/beancount-comptabilite-pour-hackers/)
 - Chinese
     - [Beancount —— 命令行复式簿记](https://wzyboy.im/post/1063.html)
     - [使用 Beancount 记录证券投资](https://wzyboy.im/post/1317.html)
