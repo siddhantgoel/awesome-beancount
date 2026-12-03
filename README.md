@@ -34,7 +34,7 @@ system — ideal for plain text accounting users and Python software developers.
 
 - [BeanDesk](https://github.com/SuperDaniel-cn/BeanDesk) - Modern desktop financial workbench for Beancount & Fava built with Tauri 2 and React 19
 - [Fava](https://beancount.github.io/fava/) - Web interface for Beancount
-- [Fava-GTK](https://github.com/johannesjh/fava-gtk) - GNOME Desktop app for Fava and Beancount
+- [Fava-GTK](https://github.com/johannesjh/favagtk) - GNOME Desktop app for Fava and Beancount
 - [Beancount Mobile](https://github.com/xuhcc/beancount-mobile) - Data entry app for Beancount plain-text accounting system
 - [Beanbook](https://github.com/pintofi/beanbook) - Android app that runs the real Beancount and Fava on the phone, on your own plain-text files, with no account or telemetry
 - [SQL queries for Beancount](http://aumayr.github.io/beancount-sql-queries/) - Example SQL queries for Beancount
@@ -49,7 +49,7 @@ system — ideal for plain text accounting users and Python software developers.
 - Alipay / 支付宝
     - [deb-sig/double-entry-generator](https://github.com/deb-sig/double-entry-generator)
     - [wzyboy/awesome-beancount](https://github.com/wzyboy/awesome-beancount/blob/master/importers/alipay_acclog.py)
-    - [dhr2333/Beancount-Trans](https://github.com/dhr2333/Beancount-Trans)
+    - [Beancount-Trans/Beancount-Trans](https://github.com/Beancount-Trans/Beancount-Trans)
 - China Merchants Bank (CMB)
     - [Debit](https://github.com/wzyboy/awesome-beancount/blob/master/importers/cmb_debit_cards.py)
     - [Credit](https://github.com/wzyboy/awesome-beancount/blob/master/importers/cmb_credit_cards.py)
@@ -82,7 +82,7 @@ system — ideal for plain text accounting users and Python software developers.
 - [Finpension](https://github.com/Dr-Nuke/drnuke-bean?tab=readme-ov-file#finpension-importer)
 - [Neon](https://tariochbctools.readthedocs.io/)
 - PostFinance
-    - [tariochbc/beancounttools](https://github.com/tarioch/beancounttools/blob/master/src/tariochbctools/importers/postfinance/importer.py)
+    - [tariochbc/beancounttools](https://github.com/tarioch/beancounttools/blob/main/src/tariochbctools/importers/postfinance/importer.py)
     - [Dr-Nuke/drnunke-bean](https://github.com/Dr-Nuke/drnuke-bean?tab=readme-ov-file#postfinance-importer-swiss)
 - [Raiffeisen](https://tariochbctools.readthedocs.io/)
 - [ZKB](https://tariochbctools.readthedocs.io/)
@@ -185,11 +185,11 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 - [metadata-spray](https://github.com/seltzered/beancount-plugins-metadata-spray) use a regex pattern to add metadata to entries
 - [portfolio_allocation](https://github.com/ghislainbourgeois/beancount_portfolio_allocation) reports on portfolio asset allocations; useful for risk analysis and for rebalancing purposes.
 - [portfolio-returns](https://github.com/hoostus/portfolio-returns) calculates money-weighted and time-weighted returns for a portfolio
-- [reds capital_gains_classifier](https://github.com/redstreet/beancount_reds_plugins/tree/master/beancount_reds_plugins/capital_gains_classifier#readme): rebooks capital gains into separate long and short accounts, and separate gains and losses accounts
-- [reds effective_date](https://github.com/redstreet/beancount_reds_plugins/tree/master/beancount_reds_plugins/effective_date#readme): enables per-posting dates (each posting in a transaction can have a different date)
-- [reds opengroup](https://github.com/redstreet/beancount_reds_plugins/tree/master/beancount_reds_plugins/opengroup#readme): Inserts open statements for sets of accounts based on specifiable rules.
-- [reds rename_accounts](https://github.com/redstreet/beancount_reds_plugins/tree/master/beancount_reds_plugins/rename_accounts#readme): rename arbitrary accounts on the fly (eg: move Taxes from Expenses to Income when you temporarily want to view all your Expenses except taxes)
-- [reds zerosum](https://github.com/redstreet/beancount_reds_plugins/tree/master/beancount_reds_plugins/zerosum#readme): find matching pairs of postings that sum up to zero. Useful in de-duplication, and tracking things such as reimbursements, rebates, etc.
+- [reds capital_gains_classifier](https://github.com/redstreet/beancount_reds_plugins/tree/main/beancount_reds_plugins/capital_gains_classifier#readme): rebooks capital gains into separate long and short accounts, and separate gains and losses accounts
+- [reds effective_date](https://github.com/redstreet/beancount_reds_plugins/tree/main/beancount_reds_plugins/effective_date#readme): enables per-posting dates (each posting in a transaction can have a different date)
+- [reds opengroup](https://github.com/redstreet/beancount_reds_plugins/tree/main/beancount_reds_plugins/opengroup#readme): Inserts open statements for sets of accounts based on specifiable rules.
+- [reds rename_accounts](https://github.com/redstreet/beancount_reds_plugins/tree/main/beancount_reds_plugins/rename_accounts#readme): rename arbitrary accounts on the fly (eg: move Taxes from Expenses to Income when you temporarily want to view all your Expenses except taxes)
+- [reds zerosum](https://github.com/redstreet/beancount_reds_plugins/tree/main/beancount_reds_plugins/zerosum#readme): find matching pairs of postings that sum up to zero. Useful in de-duplication, and tracking things such as reimbursements, rebates, etc.
 - [beancount-mortgage](https://github.com/mclate/beancount-mortgage): Plugin to simulate loan/mortgage schedule and payments.
   
 ### Fava
@@ -216,7 +216,7 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
     - <https://github.com/dtrai2/gnucash-to-beancount/>
 - Ledger to Beancount
     - <https://gist.github.com/travisdahlke/71152286b0a8826249fe>
-    - <https://github.com/zacchiro/ledger2beancount>
+    - <https://github.com/beancount/ledger2beancount>
     - <https://github.com/glasserc/ledger-to-beancount/>
 - [Beancount - Import and Sync](https://gitlab.com/alex_ford/beancount-ins)
 - [Moneywiz3 to Beancount](https://github.com/zhangzhishan/beancount_importer)
@@ -252,7 +252,7 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
     - [Manage your personal finance with beancount](https://web.archive.org/web/20201020052006/https://panavtec.me/manage-personal-finance-beancount)
     - [Managing my personal finances with beancount](https://web.archive.org/web/20201206125102/https://alexjj.com/blog/2016/managing-my-personal-finances-with-beancount/)
     - [Managing Personal Finances using Python](https://sgoel.dev/posts/managing-personal-finances-using-python/)
-    - [Moving on to Beancount](https://bloerg.net/posts/moving-on-to-beancount/)
+    - [Moving on to Beancount](https://matze.bloerg.net/posts/moving-on-to-beancount/)
     - [No-Bullshit Beancount Introduction](https://web.archive.org/web/20221119110728/https://blog.leononame.dev/2019/08/beancount/)
     - [Using LLMs to turn scripts into applications](https://djharper.dev/post/2025/08/19/using-llms-to-turn-scripts-into-applications/)
     - [One Number I Trust: Plain-Text Accounting for a Multi-Currency Household](https://lalitm.com/post/one-number-i-trust/)
