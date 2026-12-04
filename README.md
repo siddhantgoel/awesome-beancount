@@ -191,7 +191,8 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 - [reds rename_accounts](https://github.com/redstreet/beancount_reds_plugins/tree/main/beancount_reds_plugins/rename_accounts#readme): rename arbitrary accounts on the fly (eg: move Taxes from Expenses to Income when you temporarily want to view all your Expenses except taxes)
 - [reds zerosum](https://github.com/redstreet/beancount_reds_plugins/tree/main/beancount_reds_plugins/zerosum#readme): find matching pairs of postings that sum up to zero. Useful in de-duplication, and tracking things such as reimbursements, rebates, etc.
 - [beancount-mortgage](https://github.com/mclate/beancount-mortgage): Plugin to simulate loan/mortgage schedule and payments.
-  
+- [beanbuckets](https://github.com/Couchguylabs/beanbuckets) - Split an account into savings buckets in memory, from metadata, without changing the ledger
+- 
 ### Fava
 
 - [fava-envelope](https://github.com/polarmutex/fava-envelope) - Beancount Fava extension for envelope budgeting
@@ -236,7 +237,9 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 - [beanahead](https://github.com/maread99/beanahead) - Administer future transactions for a beancount ledger
 - [beanquery-mcp](https://github.com/vanto/beanquery-mcp) - MCP (Model Context Protocol) server for Beancount Ledger files
 - [Slashbooks](https://github.com/giltotherescue/slashbooks) - Local-first bookkeeping agent that can export Beancount for inspection in PTA tools
-
+- [beancron](https://github.com/Couchguylabs/beancron) - Scheduled jobs (imports, commits, rules) defined as entries in your ledger and editable from Fava
+- [beanbankrules](https://github.com/Couchguylabs/beanbankrules) - Bank rules, like QuickBooks or Xero, that categorize imported transactions using rules kept in the ledger
+- 
 ## Price Sources
 
 - [xuhcc/beancount-exchangerates](https://github.com/xuhcc/beancount-exchangerates) for [frankfurter.dev](https://frankfurter.dev/) or [exchangeratesapi.io](https://exchangeratesapi.io/) or other [fixer.io](https://fixer.io/)-like 💱 APIs
