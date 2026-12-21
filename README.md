@@ -147,6 +147,7 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 - [Beancount.io iOS App](https://apps.apple.com/us/app/id1527950512): Visualizes and connects to your Beancount.io ledger on iOS
 - [Beancount.io Android App](https://play.google.com/store/apps/details?id=io.beancount.android): Visualizes and connects to your Beancount.io ledger on Android
 - [Cocono](https://cocono.app/) ([App Store](https://apps.apple.com/app/cocono-beancount-made-easy/id6497061011)): Privacy-first iOS Beancount client with on-device AI (screenshot/voice entry, BQL dashboards, Siri/Shortcuts)
+- [WalletFeed](https://walletfeed.app/guides/apple-card-to-github/) ([App Store](https://apps.apple.com/us/app/id6827429675)): iPhone app that writes Apple Card, Apple Cash and Savings transactions from Wallet to Beancount (or hledger) files in a private GitHub repository and keeps them up to date
 
 ## Community
 
