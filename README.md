@@ -5,6 +5,8 @@ system — ideal for plain text accounting users and Python software developers.
 
 ![](images/awesome-beancount.png)
 
+> *(commercial)* = free/open-source tool backed by a commercial entity
+
 ---
 
 ## Plain Text Accounting
@@ -124,7 +126,7 @@ system — ideal for plain text accounting users and Python software developers.
 - [Red's Importers: Collection of simple importers and a framework to write your own](https://github.com/redstreet/beancount_reds_importers)
 - [Importers, plugins and price-fetchers for Beancount](https://github.com/tarioch/beancounttools)
 - [yabci - yet another beancount importer](https://codeberg.org/privatize-koala/yabci)
-- [open-banking.io](https://github.com/open-banking-io/clients/tree/main/beancount): beangulp importer syncing EEA & UK bank transactions over PSD2, decrypted client-side
+- [open-banking.io](https://github.com/open-banking-io/clients/tree/main/beancount): beangulp importer syncing EEA & UK bank transactions over PSD2, decrypted client-side *(commercial)*
 - [ledgerbridge](https://github.com/MugenLab/ledgerbridge): converts OFX 1.x/2.x/QFX, QIF, CAMT.053 and CSV to beancount with balance assertions
 
 ## Exports
@@ -133,7 +135,7 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 
 - JSON
     - <https://gist.github.com/xiaoruoruo/3fdf8d0f92b3fd85f259b35f888e4257>
-    - <https://github.com/LaunchPlatform/beancount-exporter>
+    - <https://github.com/LaunchPlatform/beancount-exporter> *(commercial)*
 - RDBMS
     - [Postgres](https://github.com/gerdemb/beanpost)
 
@@ -173,7 +175,7 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 - [autobean.narration](https://github.com/SEIAROTg/autobean/tree/master/autobean/narration): Generates transaction narration from posting narration and posting narration from comments
 - [autobean.share](https://github.com/SEIAROTg/autobean/tree/master/autobean/share): Expense split, joint bookkeeping, and debt management for personal use cases
 - [autobean.sorted](https://github.com/SEIAROTg/autobean/tree/master/autobean/sorted): Checks that transactions are in non-descending order in each file
-- [autobean.truelayer](https://github.com/SEIAROTg/autobean/tree/master/autobean/truelayer): Imports transactions from banks via [TrueLayer](https://truelayer.com/), a bank API aggregator
+- [autobean.truelayer](https://github.com/SEIAROTg/autobean/tree/master/autobean/truelayer): Imports transactions from banks via [TrueLayer](https://truelayer.com/), a bank API aggregator *(commercial)*
 - [autobean.xcheck](https://github.com/SEIAROTg/autobean/tree/master/autobean/xcheck): Cross-checks against external ledgers
 - [beancount-balancechange](https://github.com/daniel-wells/beancount_balancechange): Checks _change_ in balance between two dates
 - [beancount-balexpr](https://github.com/w1ndy/beancount_balexpr): Check balances against simple expressions combining accounts in Beancount
@@ -222,19 +224,19 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
     - <https://github.com/glasserc/ledger-to-beancount/>
 - [Beancount - Import and Sync](https://gitlab.com/alex_ford/beancount-ins)
 - [Moneywiz3 to Beancount](https://github.com/zhangzhishan/beancount_importer)
-- [Costflow](https://www.costflow.io/docs/): Convert one line message to beancount/ledger format
+- [Costflow](https://www.costflow.io/docs/): Convert one line message to beancount/ledger format *(commercial)*
 - [bean-add](https://simonvolpert.com/bean-add/): Easily add transactions to your Beancount journal
 - [Beancount Bot](https://github.com/StdioA/beancount-bot): Telegram / Mattermost bot to generate new transactions with few words
 - [Beancount Categorizer](https://github.com/bratekarate/beancount-categorizer): Automatically categorize your transactions using simple regex-based rules
 - [ofxtools](https://github.com/csingley/ofxtools): Python library for working with Open Financial Exchange (OFX) data
 - [double-entry-generator](https://github.com/deb-sig/double-entry-generator): Rule-based double-entry bookkeeping importer (from Alipay/WeChat/Huobi to Beancount).
-- [beancount-parser](https://github.com/LaunchPlatform/beancount-parser): Standalone Lark based Beancount syntax parser (not relying on Beancount library)
-- [beancount-black](https://github.com/LaunchPlatform/beancount-black): Opinionated code formatter, just like Python's black code formatter but for Beancount
-- [beanhub-web-react](https://github.com/LaunchPlatform/beanhub-web-react): React components for beancount entry input forms and [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms)
-- [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms): Data types and processors of custom beancount forms for inputting repeating similar entries easily
-- [beanhub-cli](https://github.com/LaunchPlatform/beanhub-cli): Beancount command line tools with features like formatter, [beanhub-import](https://github.com/LaunchPlatform/beanhub-import) and a [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms) web app
-- [beanhub-extract](https://github.com/LaunchPlatform/beanhub-extract): Simple Python library for extracting all kinds of bank export CSV files into standardized transaction data objects
-- [beanhub-import](https://github.com/LaunchPlatform/beanhub-import): Declarative idempotent rule-based beancount transaction import engine in Python consumes data extracted by [beanhub-extract](https://github.com/LaunchPlatform/beanhub-extract)
+- [beancount-parser](https://github.com/LaunchPlatform/beancount-parser): Standalone Lark based Beancount syntax parser (not relying on Beancount library) *(commercial)*
+- [beancount-black](https://github.com/LaunchPlatform/beancount-black): Opinionated code formatter, just like Python's black code formatter but for Beancount *(commercial)*
+- [beanhub-web-react](https://github.com/LaunchPlatform/beanhub-web-react): React components for beancount entry input forms and [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms) *(commercial)*
+- [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms): Data types and processors of custom beancount forms for inputting repeating similar entries easily *(commercial)*
+- [beanhub-cli](https://github.com/LaunchPlatform/beanhub-cli): Beancount command line tools with features like formatter, [beanhub-import](https://github.com/LaunchPlatform/beanhub-import) and a [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms) web app *(commercial)*
+- [beanhub-extract](https://github.com/LaunchPlatform/beanhub-extract): Simple Python library for extracting all kinds of bank export CSV files into standardized transaction data objects *(commercial)*
+- [beanhub-import](https://github.com/LaunchPlatform/beanhub-import): Declarative idempotent rule-based beancount transaction import engine in Python consumes data extracted by [beanhub-extract](https://github.com/LaunchPlatform/beanhub-extract) *(commercial)*
 - [beanahead](https://github.com/maread99/beanahead): Administer future transactions for a beancount ledger
 - [beanquery-mcp](https://github.com/vanto/beanquery-mcp): MCP (Model Context Protocol) server for Beancount Ledger files
 - [Slashbooks](https://github.com/giltotherescue/slashbooks): Local-first bookkeeping agent that can export Beancount for inspection in PTA tools
