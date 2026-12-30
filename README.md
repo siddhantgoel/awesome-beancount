@@ -240,6 +240,7 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 - [Slashbooks](https://github.com/giltotherescue/slashbooks) - Local-first bookkeeping agent that can export Beancount for inspection in PTA tools
 - [beancron](https://github.com/Couchguylabs/beancron) - Scheduled jobs (imports, commits, rules) defined as entries in your ledger and editable from Fava
 - [beanbankrules](https://github.com/Couchguylabs/beanbankrules) - Bank rules, like QuickBooks or Xero, that categorize imported transactions using rules kept in the ledger
+- [MT940 and CAMT.053 to CSV converter](https://github.com/traqx-factory/bank-statement-converter) - Browser tool that turns MT940 and CAMT.053 bank files into CSV for a CSV importer, and checks each statement against the bank's opening and closing balances ([live page](https://traqxsoftware.com/mt940-camt053-to-csv))
 - 
 ## Price Sources
 
