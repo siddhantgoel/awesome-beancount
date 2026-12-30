@@ -24,7 +24,7 @@ system — ideal for plain text accounting users and Python software developers.
 
 ## Alternative Implementations
 
-- [rustledger](https://github.com/rustledger/rustledger) - Pure Rust implementation, drop-in replacement, 10x faster
+- [rustledger](https://github.com/rustledger/rustledger): Pure Rust implementation, drop-in replacement, 10x faster
 
 ## Books
 
@@ -32,17 +32,21 @@ system — ideal for plain text accounting users and Python software developers.
 
 ## User Interfaces
 
-- [BeanDesk](https://github.com/SuperDaniel-cn/BeanDesk) - Modern desktop financial workbench for Beancount & Fava built with Tauri 2 and React 19
-- [Fava](https://beancount.github.io/fava/) - Web interface for Beancount
-- [Fava-GTK](https://github.com/johannesjh/favagtk) - GNOME Desktop app for Fava and Beancount
-- [Beancount Mobile](https://github.com/xuhcc/beancount-mobile) - Data entry app for Beancount plain-text accounting system
-- [Beanbook](https://github.com/pintofi/beanbook) - Android app that runs the real Beancount and Fava on the phone, on your own plain-text files, with no account or telemetry
-- [SQL queries for Beancount](http://aumayr.github.io/beancount-sql-queries/) - Example SQL queries for Beancount
-- [Beancount Telegram Bot](https://github.com/LucaBernstein/beancount-bot-tg) - Telegram bot to track Beancount transactions on the go
-- [Beancount Telegram Bot](https://github.com/blinkstu/beancount-telegram-bot) - Telegram bot powered with llm to record any complex transactions with multiuser and web interface
-- [beancount-gs](https://github.com/BaoXuebin/beancount-gs) - Self-hosted multi-user Beancount web service (React + Go) with AI assistant and MCP
+- [BeanDesk](https://github.com/SuperDaniel-cn/BeanDesk): Modern desktop financial workbench for Beancount & Fava built with Tauri 2 and React 19
+- [Fava](https://beancount.github.io/fava/): Web interface for Beancount
+- [Fava-GTK](https://github.com/johannesjh/favagtk): GNOME Desktop app for Fava and Beancount
+- [Beancount Mobile](https://github.com/xuhcc/beancount-mobile): Data entry app for Beancount plain-text accounting system
+- [Beanbook](https://github.com/pintofi/beanbook): Android app that runs the real Beancount and Fava on the phone, on your own plain-text files, with no account or telemetry
+- [SQL queries for Beancount](http://aumayr.github.io/beancount-sql-queries/): Example SQL queries for Beancount
+- [Beancount Telegram Bot](https://github.com/LucaBernstein/beancount-bot-tg): Telegram bot to track Beancount transactions on the go
+- [Beancount Telegram Bot](https://github.com/blinkstu/beancount-telegram-bot): Telegram bot powered with llm to record any complex transactions with multiuser and web interface
+- [beancount-gs](https://github.com/BaoXuebin/beancount-gs): Self-hosted multi-user Beancount web service (React + Go) with AI assistant and MCP
 
 ## Importers
+
+### Blockchain Transactions
+
+- [tariochbctools](https://tariochbctools.readthedocs.io/en/latest/importers.html#blockchain)
 
 ### China
 
@@ -54,8 +58,8 @@ system — ideal for plain text accounting users and Python software developers.
     - [Debit](https://github.com/wzyboy/awesome-beancount/blob/master/importers/cmb_debit_cards.py)
     - [Credit](https://github.com/wzyboy/awesome-beancount/blob/master/importers/cmb_credit_cards.py)
 - [WeChat Pay / 微信支付](https://github.com/deb-sig/double-entry-generator)
-- [FinancialBeancount](https://github.com/CacinieP/FinancialBeancount) - China-focused Beancount importer and deduplication pipeline for Alipay, WeChat Pay, and bank statements.
-- [BeanBridge](https://github.com/fatsheep2/beanBridge) - Browser-based rule importer (Alipay/WeChat/banks/crypto → Beancount or Ledger) powered by double-entry-generator WASM ([live demo](https://fatsheep2.github.io/beanBridge/)).
+- [FinancialBeancount](https://github.com/CacinieP/FinancialBeancount): China-focused Beancount importer and deduplication pipeline for Alipay, WeChat Pay, and bank statements.
+- [BeanBridge](https://github.com/fatsheep2/beanBridge): Browser-based rule importer (Alipay/WeChat/banks/crypto → Beancount or Ledger) powered by double-entry-generator WASM.
 
 ### Germany
 
@@ -74,7 +78,7 @@ system — ideal for plain text accounting users and Python software developers.
 ### India
 - [SBI/BOI/PAYTM/HSBC/ICICI](https://github.com/dumbPy/beancount-importers-india)
 
-### The Netherlands
+### Netherlands
 - [ABN AMRO Bank](https://github.com/deepakg/beancount-abnamro)
 
 ### Switzerland
@@ -99,10 +103,10 @@ system — ideal for plain text accounting users and Python software developers.
 ### US
 
 - [Amex](https://gist.github.com/mterwill/7fdcc573dc1aa158648aacd4e33786e8#file-importers-amex-py)
-- [Amazon](https://github.com/redstreet/beancount_reds_importers/tree/main/beancount_reds_importers/importers/amazon) (GDPR Download order data, gift card. pip-installable)
-- [Capital One](https://github.com/mtlynch/beancount-capitalone) (Credit, pip-installable)
-- [Chase](https://github.com/mtlynch/beancount-chase-bank) (Checking, Credit, pip-installable)
-- [Chase](https://github.com/ArthurFDLR/beancount-chase) (Checking, pip-installable)
+- [Amazon](https://github.com/redstreet/beancount_reds_importers/tree/main/beancount_reds_importers/importers/amazon) (GDPR Download order data, gift card)
+- [Capital One](https://github.com/mtlynch/beancount-capitalone) (Credit)
+- [Chase](https://github.com/mtlynch/beancount-chase-bank) (Checking, Credit)
+- [Chase](https://github.com/ArthurFDLR/beancount-chase) (Checking)
 - [Chase](https://gist.github.com/mterwill/7fdcc573dc1aa158648aacd4e33786e8#file-importers-chase-py) (Checking, Credit)
 - [Citi](https://gist.github.com/mterwill/7fdcc573dc1aa158648aacd4e33786e8#file-importers-citi-py)
 - [Clipper](https://git.sr.ht/~goorzhel/beancount-clipper)
@@ -112,10 +116,6 @@ system — ideal for plain text accounting users and Python software developers.
 - [Schwab](https://gist.github.com/mterwill/7fdcc573dc1aa158648aacd4e33786e8#file-importers-schwab-py)
 - [Red's Importers](https://github.com/redstreet/beancount_reds_importers/tree/main/beancount_reds_importers/importers) (Including Ally, Chase, Citi, Fidelity, Schwab, Vanguard, pip-installable)
 
-### Blockchain Transactions
-
-- [tariochbctools](https://tariochbctools.readthedocs.io/en/latest/importers.html#blockchain)
-
 ### Misc
 
 - [Beancount importers for the F-Droid Budget app and for a bank CSV](https://github.com/jamatute/beancount-importer)
@@ -124,8 +124,8 @@ system — ideal for plain text accounting users and Python software developers.
 - [Red's Importers: Collection of simple importers and a framework to write your own](https://github.com/redstreet/beancount_reds_importers)
 - [Importers, plugins and price-fetchers for Beancount](https://github.com/tarioch/beancounttools)
 - [yabci - yet another beancount importer](https://codeberg.org/privatize-koala/yabci)
-- [open-banking.io](https://github.com/open-banking-io/clients/tree/main/beancount): beangulp importer syncing EEA & UK bank transactions over PSD2, decrypted client-side; no eIDAS certificate and no per-account daily rate-limit (`pip install beancount-openbanking-io`)
-- [ledgerbridge](https://github.com/MugenLab/ledgerbridge): converts OFX 1.x/2.x/QFX, QIF, CAMT.053 and CSV to beancount with balance assertions; verifies opening + transactions == closing and refuses to write output when they disagree (Python 3.10+, stdlib only)
+- [open-banking.io](https://github.com/open-banking-io/clients/tree/main/beancount): beangulp importer syncing EEA & UK bank transactions over PSD2, decrypted client-side
+- [ledgerbridge](https://github.com/MugenLab/ledgerbridge): converts OFX 1.x/2.x/QFX, QIF, CAMT.053 and CSV to beancount with balance assertions
 
 ## Exports
 
@@ -175,13 +175,13 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 - [autobean.sorted](https://github.com/SEIAROTg/autobean/tree/master/autobean/sorted): Checks that transactions are in non-descending order in each file
 - [autobean.truelayer](https://github.com/SEIAROTg/autobean/tree/master/autobean/truelayer): Imports transactions from banks via [TrueLayer](https://truelayer.com/), a bank API aggregator
 - [autobean.xcheck](https://github.com/SEIAROTg/autobean/tree/master/autobean/xcheck): Cross-checks against external ledgers
-- [beancount-balancechange](https://github.com/daniel-wells/beancount_balancechange) - Checks _change_ in balance between two dates
-- [beancount-balexpr](https://github.com/w1ndy/beancount_balexpr) - Check balances against simple expressions combining accounts in Beancount
-- [beancount-checkclosed](https://github.com/daniel-wells/beancount_checkclosed) - Automatically insert a 0 balance check for closed balance sheet accounts
-- [beancount-lazy-plugins.filter_map](https://github.com/Evernight/beancount-lazy-plugins/blob/main/docs/filter_map/README.md) - apply operations to group of transactions selected by Fava filters
-- [beancount-lazy-plugins.valuation](https://github.com/Evernight/beancount-lazy-plugins/blob/main/docs/valuation/README.md) - track total value of the opaque fund over time
-- [beancount-lazy-plugins.tag_from_continuous_events](https://github.com/Evernight/beancount-lazy-plugins/blob/main/docs/tag_from_continuous_events/README.md) - apply tags to transactions based on Events
-- [beancount-lazy-plugins.balance_extended](https://github.com/Evernight/beancount-lazy-plugins/blob/main/docs/balance_extended/README.md) - adds extended balance assertions (full, padded, full-padded)
+- [beancount-balancechange](https://github.com/daniel-wells/beancount_balancechange): Checks _change_ in balance between two dates
+- [beancount-balexpr](https://github.com/w1ndy/beancount_balexpr): Check balances against simple expressions combining accounts in Beancount
+- [beancount-checkclosed](https://github.com/daniel-wells/beancount_checkclosed): Automatically insert a 0 balance check for closed balance sheet accounts
+- [beancount-lazy-plugins.filter_map](https://github.com/Evernight/beancount-lazy-plugins/blob/main/docs/filter_map/README.md): apply operations to group of transactions selected by Fava filters
+- [beancount-lazy-plugins.valuation](https://github.com/Evernight/beancount-lazy-plugins/blob/main/docs/valuation/README.md): track total value of the opaque fund over time
+- [beancount-lazy-plugins.tag_from_continuous_events](https://github.com/Evernight/beancount-lazy-plugins/blob/main/docs/tag_from_continuous_events/README.md): apply tags to transactions based on Events
+- [beancount-lazy-plugins.balance_extended](https://github.com/Evernight/beancount-lazy-plugins/blob/main/docs/balance_extended/README.md): adds extended balance assertions (full, padded, full-padded)
 - [beangrow](https://github.com/beancount/beangrow) computes investment returns on a variety of assets
 - [metadata-spray](https://github.com/seltzered/beancount-plugins-metadata-spray) use a regex pattern to add metadata to entries
 - [portfolio_allocation](https://github.com/ghislainbourgeois/beancount_portfolio_allocation) reports on portfolio asset allocations; useful for risk analysis and for rebalancing purposes.
@@ -192,22 +192,22 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 - [reds rename_accounts](https://github.com/redstreet/beancount_reds_plugins/tree/main/beancount_reds_plugins/rename_accounts#readme): rename arbitrary accounts on the fly (eg: move Taxes from Expenses to Income when you temporarily want to view all your Expenses except taxes)
 - [reds zerosum](https://github.com/redstreet/beancount_reds_plugins/tree/main/beancount_reds_plugins/zerosum#readme): find matching pairs of postings that sum up to zero. Useful in de-duplication, and tracking things such as reimbursements, rebates, etc.
 - [beancount-mortgage](https://github.com/mclate/beancount-mortgage): Plugin to simulate loan/mortgage schedule and payments.
-- [beanbuckets](https://github.com/Couchguylabs/beanbuckets) - Split an account into savings buckets in memory, from metadata, without changing the ledger
-- 
+- [beanbuckets](https://github.com/Couchguylabs/beanbuckets): Split an account into savings buckets in memory, from metadata, without changing the ledger
+
 ### Fava
 
-- [fava-envelope](https://github.com/polarmutex/fava-envelope) - Beancount Fava extension for envelope budgeting
-- [fava-dashboards](https://github.com/andreasgerstmayr/fava-dashboards) - Additional fully custom dashboards
+- [fava-envelope](https://github.com/polarmutex/fava-envelope): Beancount Fava extension for envelope budgeting
+- [fava-dashboards](https://github.com/andreasgerstmayr/fava-dashboards): Additional fully custom dashboards
 - [fava-portfolio-returns](https://github.com/andreasgerstmayr/fava-portfolio-returns) shows portfolio returns
 - [fava-portfolio-summary](https://github.com/PhracturedBlue/fava-portfolio-summary) grouped portfolio view; also calculate MWRR (Money-Weighted Rate of Return) or TWRR (Time-Weighted Rate of Return)
 - [fava-classy-portfolio](https://github.com/seltzered/fava-classy-portfolio) displays a list of different portfolios, with breakdowns using metadata labels
 - [fava_investor](https://github.com/redstreet/fava_investor) reports, analyses, and tools for investments
 - [fava_budget_freedom](https://github.com/Leon2xiaowu/fava_budget_freedom) provide flexible and powerful budget management and visualization features
-- [fava-currency-tracker](https://github.com/Evernight/fava-currency-tracker) - Currency exchange rate dashboard for Fava
-- [fava-git](https://github.com/Evernight/fava-git) - simple Git integration for Fava
-- [beantab](https://github.com/Evernight/beantab) - Beancount Fava extension for balances editing visualization
-- [beancount-plugin-tax-uk](https://github.com/Evernight/beancount-plugin-tax-uk) - UK tax reporting for Beancount (capital gains and more)
-- [beancount-zakat](https://github.com/WildeBeast2521/beancount-zakat) - Zakat calculation against the gold and silver nisab, as a Fava dashboard and a CLI
+- [fava-currency-tracker](https://github.com/Evernight/fava-currency-tracker): Currency exchange rate dashboard for Fava
+- [fava-git](https://github.com/Evernight/fava-git): simple Git integration for Fava
+- [beantab](https://github.com/Evernight/beantab): Beancount Fava extension for balances editing visualization
+- [beancount-plugin-tax-uk](https://github.com/Evernight/beancount-plugin-tax-uk): UK tax reporting for Beancount (capital gains and more)
+- [beancount-zakat](https://github.com/WildeBeast2521/beancount-zakat): Zakat calculation against the gold and silver nisab, as a Fava dashboard and a CLI
 
 ## Tools
 
@@ -222,25 +222,25 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
     - <https://github.com/glasserc/ledger-to-beancount/>
 - [Beancount - Import and Sync](https://gitlab.com/alex_ford/beancount-ins)
 - [Moneywiz3 to Beancount](https://github.com/zhangzhishan/beancount_importer)
-- [Costflow](https://www.costflow.io/docs/) - Convert one line message to beancount/ledger format
-- [bean-add](https://simonvolpert.com/bean-add/) - Easily add transactions to your Beancount journal
-- [Beancount Bot](https://github.com/StdioA/beancount-bot) - Telegram / Mattermost bot to generate new transactions with few words
-- [Beancount Categorizer](https://github.com/bratekarate/beancount-categorizer) - Automatically categorize your transactions using simple regex-based rules
-- [ofxtools](https://github.com/csingley/ofxtools) - Python library for working with Open Financial Exchange (OFX) data
-- [double-entry-generator](https://github.com/deb-sig/double-entry-generator) - Rule-based double-entry bookkeeping importer (from Alipay/WeChat/Huobi to Beancount).
-- [beancount-parser](https://github.com/LaunchPlatform/beancount-parser) - Standalone Lark based Beancount syntax parser (not relying on Beancount library)
-- [beancount-black](https://github.com/LaunchPlatform/beancount-black) - Opinionated code formatter, just like Python's black code formatter but for Beancount
-- [beanhub-web-react](https://github.com/LaunchPlatform/beanhub-web-react) - React components for beancount entry input forms and [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms)
-- [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms) - Data types and processors of custom beancount forms for inputting repeating similar entries easily
-- [beanhub-cli](https://github.com/LaunchPlatform/beanhub-cli) - Beancount command line tools with features like formatter, [beanhub-import](https://github.com/LaunchPlatform/beanhub-import) and a [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms) web app
-- [beanhub-extract](https://github.com/LaunchPlatform/beanhub-extract) - Simple Python library for extracting all kinds of bank export CSV files into standardized transaction data objects
-- [beanhub-import](https://github.com/LaunchPlatform/beanhub-import) - Declarative idempotent rule-based beancount transaction import engine in Python consumes data extracted by [beanhub-extract](https://github.com/LaunchPlatform/beanhub-extract)
-- [beanahead](https://github.com/maread99/beanahead) - Administer future transactions for a beancount ledger
-- [beanquery-mcp](https://github.com/vanto/beanquery-mcp) - MCP (Model Context Protocol) server for Beancount Ledger files
-- [Slashbooks](https://github.com/giltotherescue/slashbooks) - Local-first bookkeeping agent that can export Beancount for inspection in PTA tools
-- [beancron](https://github.com/Couchguylabs/beancron) - Scheduled jobs (imports, commits, rules) defined as entries in your ledger and editable from Fava
-- [beanbankrules](https://github.com/Couchguylabs/beanbankrules) - Bank rules, like QuickBooks or Xero, that categorize imported transactions using rules kept in the ledger
-- 
+- [Costflow](https://www.costflow.io/docs/): Convert one line message to beancount/ledger format
+- [bean-add](https://simonvolpert.com/bean-add/): Easily add transactions to your Beancount journal
+- [Beancount Bot](https://github.com/StdioA/beancount-bot): Telegram / Mattermost bot to generate new transactions with few words
+- [Beancount Categorizer](https://github.com/bratekarate/beancount-categorizer): Automatically categorize your transactions using simple regex-based rules
+- [ofxtools](https://github.com/csingley/ofxtools): Python library for working with Open Financial Exchange (OFX) data
+- [double-entry-generator](https://github.com/deb-sig/double-entry-generator): Rule-based double-entry bookkeeping importer (from Alipay/WeChat/Huobi to Beancount).
+- [beancount-parser](https://github.com/LaunchPlatform/beancount-parser): Standalone Lark based Beancount syntax parser (not relying on Beancount library)
+- [beancount-black](https://github.com/LaunchPlatform/beancount-black): Opinionated code formatter, just like Python's black code formatter but for Beancount
+- [beanhub-web-react](https://github.com/LaunchPlatform/beanhub-web-react): React components for beancount entry input forms and [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms)
+- [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms): Data types and processors of custom beancount forms for inputting repeating similar entries easily
+- [beanhub-cli](https://github.com/LaunchPlatform/beanhub-cli): Beancount command line tools with features like formatter, [beanhub-import](https://github.com/LaunchPlatform/beanhub-import) and a [beanhub-forms](https://github.com/LaunchPlatform/beanhub-forms) web app
+- [beanhub-extract](https://github.com/LaunchPlatform/beanhub-extract): Simple Python library for extracting all kinds of bank export CSV files into standardized transaction data objects
+- [beanhub-import](https://github.com/LaunchPlatform/beanhub-import): Declarative idempotent rule-based beancount transaction import engine in Python consumes data extracted by [beanhub-extract](https://github.com/LaunchPlatform/beanhub-extract)
+- [beanahead](https://github.com/maread99/beanahead): Administer future transactions for a beancount ledger
+- [beanquery-mcp](https://github.com/vanto/beanquery-mcp): MCP (Model Context Protocol) server for Beancount Ledger files
+- [Slashbooks](https://github.com/giltotherescue/slashbooks): Local-first bookkeeping agent that can export Beancount for inspection in PTA tools
+- [beancron](https://github.com/Couchguylabs/beancron): Scheduled jobs (imports, commits, rules) defined as entries in your ledger and editable from Fava
+- [beanbankrules](https://github.com/Couchguylabs/beanbankrules): Bank rules, like QuickBooks or Xero, that categorize imported transactions using rules kept in the ledger
+
 ## Price Sources
 
 - [xuhcc/beancount-exchangerates](https://github.com/xuhcc/beancount-exchangerates) for [frankfurter.dev](https://frankfurter.dev/) or [exchangeratesapi.io](https://exchangeratesapi.io/) or other [fixer.io](https://fixer.io/)-like 💱 APIs
@@ -260,7 +260,7 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
     - [No-Bullshit Beancount Introduction](https://web.archive.org/web/20221119110728/https://blog.leononame.dev/2019/08/beancount/)
     - [Using LLMs to turn scripts into applications](https://djharper.dev/post/2025/08/19/using-llms-to-turn-scripts-into-applications/)
     - [One Number I Trust: Plain-Text Accounting for a Multi-Currency Household](https://lalitm.com/post/one-number-i-trust/)
-    - [Building Useful Agents Over Email](https://haulos.com/blog/building-agents-over-email/#accountant) - Pyry Haulos uses Claude Code to turn emailed receipts and bank statements into Beancount pull requests.
+    - [Building Useful Agents Over Email](https://haulos.com/blog/building-agents-over-email/#accountant)
 - French
     - [Beancount ou la comptabilité pour les hackers](https://cyril.deguet.com/blog/beancount-comptabilite-pour-hackers/)
 - Chinese
