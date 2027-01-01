@@ -215,6 +215,7 @@ How to export (the "inferred" _extended form_ of) `*.beancount` to other formats
 
 - [Importer from YNAB to Beancount](https://github.com/hoostus/beancount-ynab)
 - [CSV to Beancount](https://github.com/PaNaVTEC/csv2beancount)
+- [Bank Statement Formatter (QBO/QFX/OFX & PDF to CSV)](https://bankstatementformatter.com/qbo-to-csv-converter) - Browser-local converter for preparing Beancount/plain-text accounting inputs: unlimited free `.qbo`/`.qfx`/`.ofx` to CSV conversion (zero uploads, no signup) and free 3-page digital bank PDF to CSV/Excel with running-balance checks; optional one-time paid packs unlock longer local PDFs or separate opt-in cloud OCR.
 - GnuCash to Beancount
     - <https://github.com/henriquebastos/gnucash-to-beancount/>
     - <https://github.com/dtrai2/gnucash-to-beancount/>
