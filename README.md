@@ -128,6 +128,7 @@ system — ideal for plain text accounting users and Python software developers.
 - [yabci - yet another beancount importer](https://codeberg.org/privatize-koala/yabci)
 - [open-banking.io](https://github.com/open-banking-io/clients/tree/main/beancount): beangulp importer syncing EEA & UK bank transactions over PSD2, decrypted client-side *(commercial)*
 - [ledgerbridge](https://github.com/MugenLab/ledgerbridge): converts OFX 1.x/2.x/QFX, QIF, CAMT.053 and CSV to beancount with balance assertions
+- [statementdrop-mcp](https://github.com/gloomysummer/statementdrop-mcp): MIT-licensed, zero-upload local converter (OFX/QFX/QBO/QIF/CSV to balanced Beancount directives or clean CSV)
 
 ## Exports
 
